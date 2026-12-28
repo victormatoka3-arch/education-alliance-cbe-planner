@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8faf7" />
+    <title>Education Alliance — CBE Planner</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22><rect width=%2240%22 height=%2240%22 rx=%228%22 fill=%22%232f6a50%22/><path d=%22M20 7 31 12v8c0 7-5 10.5-11 12-6-1.5-11-5-11-12v-8l11-5Zm-5 13 3.5 3.5L26 16%22 fill=%22none%22 stroke=%22white%22 stroke-width=%222%22/></svg>" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M20 5 34 11v10c0 8.2-5.8 12.8-14 15-8.2-2.2-14-6.8-14-15V11l14-6Z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m12.5 20 5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <strong>Education Alliance</strong>
+          <span>CBE Planner</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-item active" data-view="overview">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+          <span>Overview</span>
+        </button>
+        <button class="nav-item" data-view="lesson-plans">
+          <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v5h4M9 12h7M9 16h7"/></svg>
+          <span>Lesson plans</span>
+        </button>
+        <button class="nav-item" data-view="curriculum">
+          <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 5.5v15M8 7h8M8 11h6"/></svg>
+          <span>Curriculum design</span>
+        </button>
+        <button class="nav-item" data-view="assessments">
+          <svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/><path d="m4 7 6-4 6 7 6-6"/></svg>
+          <span>Assessments</span>
+        </button>
+        <button class="nav-item" data-view="calendar">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M7 14h3M14 14h3M7 18h3"/></svg>
+          <span>Calendar</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-view="settings">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.8 1.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V20h-6v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3v-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 6 5.2l.1.1a1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.5V4h6v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.5 1h.1v4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg>
+          <span>Settings</span>
+        </button>
+        <div class="profile">
+          <div class="avatar">OM</div>
+          <div class="profile-copy"><strong>Olive Mwangi</strong><span>Kindergarten teacher</span></div>
+          <button class="icon-button" aria-label="More profile options">•••</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Open menu">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="topbar-actions">
+          <button class="school-select">Greenfield Kindergarten <svg viewBox="0 0 20 20"><path d="m6 8 4 4 4-4"/></svg></button>
+          <button class="notification-button" aria-label="Notifications">
+            <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <section class="content" id="content">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">MONDAY, 28 DECEMBER</p>
+            <h1>Good morning, Olive</h1>
+          </div>
+          <button class="primary-button" id="newPlanButton">
+            <svg viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg>
+            New lesson plan
+          </button>
+        </div>
+
+        <div class="week-strip" id="weekStrip">
+          <button class="week-nav" aria-label="Previous week">‹</button>
+          <div class="week-days" id="weekDays"></div>
+          <button class="week-nav" aria-label="Next week">›</button>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="schedule-panel">
+            <div class="section-heading">
+              <div><h2>Today’s schedule</h2><p id="todayDate">Monday, 28 December</p></div>
+              <button class="text-button">View calendar <span>→</span></button>
+            </div>
+            <div class="timeline" id="timeline"></div>
+          </section>
+
+          <aside class="side-column">
+            <section class="progress-card">
+              <div class="section-heading compact">
+                <div><h2>Weekly progress</h2><p>Term 1</p></div>
+                <button class="icon-button" aria-label="More weekly progress options">•••</button>
+              </div>
+              <div class="progress-ring" aria-label="72 percent complete">
+                <svg viewBox="0 0 120 120">
+                  <circle class="ring-bg" cx="60" cy="60" r="48"/>
+                  <circle class="ring-value" cx="60" cy="60" r="48"/>
+                </svg>
+                <div><strong>72%</strong><span>Complete</span></div>
+              </div>
+              <div class="progress-stats">
+                <div><strong id="plannedCount">8</strong><span>Planned</span></div>
+                <div><strong id="taughtCount">6</strong><span>Taught</span></div>
+                <div><strong>2</strong><span>Remaining</span></div>
+              </div>
+            </section>
+
+            <section class="curriculum-card">
+              <div class="curriculum-icon">
+                <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 5.5v15M8 7h8M8 11h6"/></svg>
+              </div>
+              <div>
+                <span>KICD resource</span>
+                <h3>Curriculum designs</h3>
+                <p>Kindergarten CBE materials</p>
+              </div>
+              <a class="resource-link" href="https://kicd.ac.ke/cbc-materials/curriculum-designs/" target="_blank" rel="noopener" aria-label="Open KICD curriculum designs">↗</a>
+            </section>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-backdrop" id="modalBackdrop" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-heading">
+          <div><p class="eyebrow">NEW PLAN</p><h2 id="modalTitle">Create a lesson plan</h2></div>
+          <button class="icon-button" id="closeModal" aria-label="Close">×</button>
+        </div>
+        <form id="lessonForm">
+          <label>Lesson title<input name="title" required placeholder="e.g. Counting objects in our environment" /></label>
+          <div class="form-row">
+            <label>Learning area
+              <select name="area">
+                <option>Language activities</option>
+                <option>Mathematical activities</option>
+                <option>Environmental activities</option>
+                <option>Creative activities</option>
+                <option>Movement and nutrition</option>
+              </select>
+            </label>
+            <label>Time
+              <input name="time" type="time" value="09:00" required />
+            </label>
+          </div>
+          <label>Learning outcome<textarea name="outcome" rows="3" placeholder="What should learners be able to do?"></textarea></label>
+          <div class="modal-actions"><button type="button" class="secondary-button" id="cancelModal">Cancel</button><button type="submit" class="primary-button">Create plan</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
